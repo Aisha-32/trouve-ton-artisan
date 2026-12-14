@@ -1,0 +1,5 @@
+server/.env
+server/node_modules/
+server/mysql-public-key.pem
+client/node_modules/
+client/dist/
